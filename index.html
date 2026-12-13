@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#041 Space Race Data — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg class="logo" viewBox="0 0 64 64" aria-label="Rocket logo"><path d="M32 3c8 8 12 18 12 30l-12 8-12-8c0-12 4-22 12-30z" fill="#e6edf7"/><circle cx="32" cy="22" r="6" fill="#0a1428"/><path d="M20 33l-9 13 11-3M44 33l9 13-11-3" fill="#ff7a1a"/><path d="M27 45h10l-5 15z" fill="#ffb37a"/></svg>
+<div><h1>#041 Space Race Data <span class="badge">Intermediate</span></h1>
+<p class="sub">An interactive timeline and analysis of landmark space missions, 1957–2024, from an embedded sample dataset. Filter by country, decade and mission type — charts and statistics recalculate from the same data.</p></div>
+</header>
+<main>
+<div class="note"><strong>Sample dataset:</strong> 24 well-known missions with year, country/agency, type and crew size, embedded for learning. It is a curated highlights list, not a complete launch record, and figures are simplified.</div>
+<section class="controls">
+<label>SEARCH<input id="q" type="search" placeholder="e.g. Apollo, Mars, station"></label>
+<label>COUNTRY / AGENCY<select id="country"><option value="">All</option></select></label>
+<label>DECADE<select id="decade"><option value="">All decades</option></select></label>
+<label>TYPE<select id="type"><option value="">All types</option></select></label>
+</section>
+<section class="stats" id="stats"></section>
+<div class="grid">
+<section class="panel"><h2>Mission timeline (<span id="count">0</span>)</h2><div id="timeline"></div></section>
+<section>
+<div class="panel"><h2>Missions per decade (filtered)</h2><div id="chart"></div></div>
+<div class="panel" style="margin-top:18px"><h2>Mission detail</h2><div class="detail" id="detail">Select a mission on the timeline to read about it here. Use the star to save favourites — they persist in your browser.</div></div>
+</section>
+</div>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
